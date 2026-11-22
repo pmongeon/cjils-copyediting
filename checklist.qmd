@@ -18,27 +18,39 @@ In their work, copyeditors should be encouraged to observe certain principles. T
 
 ### Copyediting procedures
 
-One possible method of working is to deal with all the required levels of editing together, during one or two readings of a manuscript, followed by a separate stage for cross-checking and styling references. Another method is to edit the language first, at the same time as substantive editing if this is required, followed by format and mechanical style, again with reference checking as a separate stage.
+Copyeditors are responsible for both the *copyediting* and the *layout editing*. One possible method of working is to deal with all the required levels of editing together, during one or two readings of a manuscript, followed by a separate stage for cross-checking and styling references. Another method is to edit the language first, at the same time as substantive editing if this is required, followed by format and mechanical style, again with reference checking as a separate stage. 
+
+Both methods should start with a Word document, (.docx format), with tracking enabled. This allows easy communication and feedback with the author(s) for change approval, comments, or editing. Once the author(s) have approved substantive copyediting changes and recommendations, then the work moves to layout in Overleaf. Copyeditors may use their own account or the CJILS account for layout. Please see the page on Overleaf for more details. After the final proof is ready, please share the link from your personal account with the Production Manager so that they may transfer it to the CJILS account. 
+
+#### ** For Production Managers**
+Make sure the final proof is in the CJILS Overleaf account. This enables us to make future changes, edits, corrections, ammendments, versioning, or retractions. See the section on OJS for details on these processes. 
+
 
 ## Editing Checklists
 
 ### CJILS Specific Requirements
 
+-   [ ] For copyediting, ss the working document in Word .docx format with tracking turned on?
+
 -   [ ] Does the first page include all the required information (**title, author names, institution, abstract, keywords, Orcid ID if known**)?
 
 -   [ ] Are the authors’ names and institution correct?
 
--   [ ] Is an abstract of the correct kind included (**50-100 words in length**)?
+-   [ ] Is an abstract of the correct kind included (** approx. 250 words in length**)?
 
--   [ ] Is it unblinded? If not, check in with the Production Editor.
+-   [ ] Is it unblinded? If not, check in with the Production Manager.
 
--   [ ] Is the About the Author(s) statement properly positioned and marked?
+-   [ ] Is the 'About the Author(s)'' statement properly positioned and marked?
 
 -   [ ] Are acknowledgements, if added, properly positioned and marked?
 
 -   [ ] Do the references have DOIs or links where applicable? Do the links work?
 
--   [ ] Does the manuscript follow Chicago Author-Date style? Including in-text citations and references?
+-   [ ] Does the manuscript follow APA style? Including in-text citations and references?
+
+-   [ ] If you are doing layout in your personal Overleaf account, have you shared the link with the production manager?
+
+-   [ ] If you ware working in the CJILS Overleaf account, is the file named the same as in OJS?
 
 ### Level 1. Checklist for mechanical style and format of text
 
@@ -76,9 +88,9 @@ One possible method of working is to deal with all the required levels of editin
 
 -   [ ] Do tables have clear titles, column headings, and footnotes, as needed?
 
--   [ ]  Have abbreviations in tables been explained?
+-   [ ] Have abbreviations in tables been explained?
 
--   [ ]  Is the arithmetic in tables correct — do numbers in table columns add up correctly, and are percentages correct?
+-   [ ] Is the arithmetic in tables correct — do numbers in table columns add up correctly, and are percentages correct?
 
 #### Figures
 
@@ -110,7 +122,7 @@ One possible method of working is to deal with all the required levels of editin
 
 -   [ ] If journal titles are abbreviated, are abbreviations correct?
 
--   [ ]  Does the form of references to books, reports, and other types of publication match the Chicago Author-Date?
+-   [ ] Does the form of references to books, reports, and other types of publication match the Chicago Author-Date?
 
 -   [ ] Are DOIs and links to e-articles present and valid?
 
@@ -153,5 +165,8 @@ One possible method of working is to deal with all the required levels of editin
 -   [ ] Have the simplest words and the simplest ways of writing been used?
 
 -   [ ] Have sexist, racist, or dehumanizing terms been transformed or removed?
+
+
+
 
 *Adapted from O’Connor, Maeve, Margaret Cooter, and Sylwia B. Ufnalska. "1.1: Copy-editing scientific papers." P. Smart, H. Maisonneuve & A. Polderman, eds (2013).*

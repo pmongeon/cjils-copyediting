@@ -8,11 +8,36 @@
 
 ### OJS 3.5 Manual
 
+-   
+
 -   [Publication and post-publication](https://docs.pkp.sfu.ca/learning-ojs/editorial-workflow/en/publication.html)
 
 -   [Using OJS for multiple languages](https://docs.pkp.sfu.ca/multiling-guide/en/)
 
-Updating metadata
+### General Process for Journal Managers
+
+1.  assignment
+2.  preparing content for review
+3.  assign reviewers - a how-to to chose reviewers
+4.  send feedback to authors
+5.  receive edited version with explanations
+6.  review edits and explanations - bring concerns to editor
+7.  follow up with additional reviews and edits with author if needed
+8.  move to copyediting
+9.  send out announcement for copyediting work
+10. assign copyeditor - follow up on timeframe
+11. review copyediting work - send to author for review
+12. receive edits and approvals from authors
+13. if acceptable, move to production
+14. Layout - see notes on Overleaf
+15. send layout version to authors
+16. if approved - finalize layout
+17. send authors final proof with due date for their review
+    1.  include copyright form
+18. if approved, schedule production release
+19. send to production, deposit metadata in Crossref
+
+### Updating metadata
 
 Should you need to update an published article, you will need to first unpublish the article, make the necessary adjustments, then republish. Once you have done this, you may need to push the metadata to Crossref. Go to DOI, then select the article, and under 'Bulk Actions' you can select 'Deposit DOIs'. This will ask you for confirmation.
 

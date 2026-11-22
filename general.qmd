@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This documentation is for CJILS Production Managers, Copyeditors, and Layout Editors and gives a detailed description of the roles and responsibilities for each. All production processes are managed through the CJILS OJS instance hosted by the University of Western Ontario. [link](https://ojs.lib.uwo.ca/index.php/cjils/submissions) Currently, we are using OJS 3.3 for this journal. You can reference PKP documentation [here](https://docs.pkp.sfu.ca/learning-ojs/3.3/en/) or a video playlist [here](https://www.youtube.com/watch?v=5Hwkqj4Jvew&list=PLg358gdRUrDUKJbWtr4bgy133_jwoiqoF&index=1). OJS will be updated to 3.5 in mid-October to mid-December of 2026.
+This documentation is for CJILS Production Managers, and Copyeditors Editors, and gives a detailed description of the roles and responsibilities for each. All production processes are managed through the CJILS OJS instance hosted by the University of Western Ontario. [link](https://ojs.lib.uwo.ca/index.php/cjils/submissions) Currently, we are using OJS 3.3 for this journal. You can reference PKP documentation [here](https://docs.pkp.sfu.ca/learning-ojs/3.3/en/) or a video playlist [here](https://www.youtube.com/watch?v=5Hwkqj4Jvew&list=PLg358gdRUrDUKJbWtr4bgy133_jwoiqoF&index=1). OJS will be updated to 3.5 in mid-October to mid-December of 2026.
 
 Additionally, we use an subscription to Overleaf for formatting the proofs and final versions of each work. You can find the login for our Overleaf account [here](https://www.overleaf.com/project). More details on how to set up each Overleaf project will be included in the Copyediting section below.
 
