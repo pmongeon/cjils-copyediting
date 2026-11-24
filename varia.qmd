@@ -1,4 +1,5 @@
 # Varia {.unnumbered}
+This section covers setting up each work to support multiple or languages other than English in Overleaf / Latex. 
 
 ## Dealing with non-latin languages
 

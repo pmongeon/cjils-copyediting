@@ -1,5 +1,5 @@
 # Tables {.unnumbered}
-
+This page is for working with tables in Overleaf / Latex. 
 ## One vs two column tables
 
 ### Single Column Table

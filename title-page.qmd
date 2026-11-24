@@ -1,5 +1,7 @@
 # Title page {.unnumbered}
 
+This section covers technical aspects of using Overleaf to set up the Title page. This is both the Copyeditor and the Journal Manger's responsibility.
+
 ## Title
 
 ## Abstract
