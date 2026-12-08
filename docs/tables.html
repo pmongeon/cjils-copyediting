@@ -20,40 +20,6 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-/* CSS for syntax highlighting */
-pre > code.sourceCode { white-space: pre; position: relative; }
-pre > code.sourceCode > span { line-height: 1.25; }
-pre > code.sourceCode > span:empty { height: 1.2em; }
-.sourceCode { overflow: visible; }
-code.sourceCode > span { color: inherit; text-decoration: inherit; }
-div.sourceCode { margin: 1em 0; }
-pre.sourceCode { margin: 0; }
-@media screen {
-div.sourceCode { overflow: auto; }
-}
-@media print {
-pre > code.sourceCode { white-space: pre-wrap; }
-pre > code.sourceCode > span { display: inline-block; text-indent: -5em; padding-left: 5em; }
-}
-pre.numberSource code
-  { counter-reset: source-line 0; }
-pre.numberSource code > span
-  { position: relative; left: -4em; counter-increment: source-line; }
-pre.numberSource code > span > a:first-child::before
-  { content: counter(source-line);
-    position: relative; left: -1em; text-align: right; vertical-align: baseline;
-    border: none; display: inline-block;
-    -webkit-touch-callout: none; -webkit-user-select: none;
-    -khtml-user-select: none; -moz-user-select: none;
-    -ms-user-select: none; user-select: none;
-    padding: 0 4px; width: 4em;
-  }
-pre.numberSource { margin-left: 3em;  padding-left: 4px; }
-div.sourceCode
-  {   }
-@media screen {
-pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
-}
 </style>
 
 
@@ -272,7 +238,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#column-width" id="toc-column-width" class="nav-link" data-scroll-target="#column-width">Column width</a></li>
   </ul></li>
   <li><a href="#linebreak-after-caption" id="toc-linebreak-after-caption" class="nav-link" data-scroll-target="#linebreak-after-caption">Linebreak after caption</a></li>
-  <li><a href="#rows" id="toc-rows" class="nav-link" data-scroll-target="#rows">Rows</a></li>
   <li><a href="#borders" id="toc-borders" class="nav-link" data-scroll-target="#borders">Borders</a></li>
   <li><a href="#merging-rows-and-columns" id="toc-merging-rows-and-columns" class="nav-link" data-scroll-target="#merging-rows-and-columns">Merging rows and columns</a>
   <ul class="collapse">
@@ -280,12 +245,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#merging-rows" id="toc-merging-rows" class="nav-link" data-scroll-target="#merging-rows">Merging rows</a></li>
   </ul></li>
   <li><a href="#notes" id="toc-notes" class="nav-link" data-scroll-target="#notes">Notes</a></li>
-  <li><a href="#putting-it-all-together" id="toc-putting-it-all-together" class="nav-link" data-scroll-target="#putting-it-all-together">Putting it all together</a></li>
   <li><a href="#tips-and-tricks-1" id="toc-tips-and-tricks-1" class="nav-link" data-scroll-target="#tips-and-tricks-1">Tips and tricks</a>
   <ul class="collapse">
   <li><a href="#copy-pasting-from-word" id="toc-copy-pasting-from-word" class="nav-link" data-scroll-target="#copy-pasting-from-word">Copy pasting from Word</a></li>
   <li><a href="#copilot" id="toc-copilot" class="nav-link" data-scroll-target="#copilot">Copilot</a></li>
   </ul></li>
+  <li><a href="#resources" id="toc-resources" class="nav-link" data-scroll-target="#resources">Resources</a></li>
   </ul>
 </nav>
     </div>
@@ -314,26 +279,17 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p>This page is for working with tables in Overleaf / Latex. ## One vs two column tables</p>
 <section id="single-column-table" class="level3">
 <h3 class="anchored" data-anchor-id="single-column-table">Single Column Table</h3>
-<div class="sourceCode" id="cb1"><pre class="sourceCode numberSource {latex}} number-lines code-with-copy"><code class="sourceCode"><span id="cb1-1"><a href="#cb1-1"></a>\begin{table}</span>
-<span id="cb1-2"><a href="#cb1-2"></a>  \begin{tabular}</span>
-<span id="cb1-3"><a href="#cb1-3"></a>  \end{tabular}</span>
-<span id="cb1-4"><a href="#cb1-4"></a>\end{table}</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p><code>{latex}} \begin{table}   \begin{tabular}   \end{tabular} \end{table}</code></p>
 </section>
 <section id="two-column-table" class="level3">
 <h3 class="anchored" data-anchor-id="two-column-table">Two-Column Table</h3>
-<div class="sourceCode" id="cb2"><pre class="sourceCode numberSource {latex}} number-lines code-with-copy"><code class="sourceCode"><span id="cb2-1"><a href="#cb2-1"></a>\begin{table*}</span>
-<span id="cb2-2"><a href="#cb2-2"></a>  \begin{tabularx}</span>
-<span id="cb2-3"><a href="#cb2-3"></a>  \end{tabularx}</span>
-<span id="cb2-4"><a href="#cb2-4"></a>\end{table*}</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p><code>{latex}} \begin{table*}   \begin{tabularx}   \end{tabularx} \end{table*}</code></p>
 </section>
 <section id="long-tables" class="level3">
 <h3 class="anchored" data-anchor-id="long-tables">Long Tables</h3>
 <section id="two-column" class="level4">
 <h4 class="anchored" data-anchor-id="two-column">Two column</h4>
-<div class="sourceCode" id="cb3"><pre class="sourceCode numberSource {latex}} number-lines code-with-copy"><code class="sourceCode"><span id="cb3-1"><a href="#cb3-1"></a>\begin{table*}</span>
-<span id="cb3-2"><a href="#cb3-2"></a>  \begin{longtable}</span>
-<span id="cb3-3"><a href="#cb3-3"></a>  \end{longtable}</span>
-<span id="cb3-4"><a href="#cb3-4"></a>\end{table*}</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p><code>{latex}} \begin{table*}   \begin{longtable}   \end{longtable} \end{table*}</code></p>
 </section>
 </section>
 <section id="table-position" class="level2">
@@ -383,10 +339,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </section>
 <section id="example" class="level3">
 <h3 class="anchored" data-anchor-id="example">Example</h3>
-<div class="sourceCode" id="cb4"><pre class="sourceCode numberSource {latex}} number-lines code-with-copy"><code class="sourceCode"><span id="cb4-1"><a href="#cb4-1"></a>\begin{table*}</span>
-<span id="cb4-2"><a href="#cb4-2"></a>  \begin{longtable}</span>
-<span id="cb4-3"><a href="#cb4-3"></a>  \end{longtable}</span>
-<span id="cb4-4"><a href="#cb4-4"></a>\end{table*}</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p><code>{latex}} \begin{table*}   \begin{longtable}   \end{longtable} \end{table*}</code></p>
 </section>
 <section id="tips-and-tricks" class="level3">
 <h3 class="anchored" data-anchor-id="tips-and-tricks">Tips and tricks</h3>
@@ -412,15 +365,11 @@ Do not fight LaTeX
 <section id="caption" class="level2">
 <h2 class="anchored" data-anchor-id="caption">Caption</h2>
 <p>The caption is the first element in the table.</p>
-<div class="sourceCode" id="cb5"><pre class="sourceCode numberSource {latex}} number-lines code-with-copy"><code class="sourceCode"><span id="cb5-1"><a href="#cb5-1"></a>\caption{\label{tbl-mytable}\textit{title of the table goes here}}</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p><code>{latex}} \caption{\label{tbl-mytable}\textit{title of the table goes here}}</code></p>
 </section>
 <section id="columns" class="level2">
 <h2 class="anchored" data-anchor-id="columns">Columns</h2>
-<div class="sourceCode" id="cb6"><pre class="sourceCode numberSource {latex}} number-lines code-with-copy"><code class="sourceCode"><span id="cb6-1"><a href="#cb6-1"></a>\begin{tabularx}{\textwidth}{%</span>
-<span id="cb6-2"><a href="#cb6-2"></a>  &gt;{\raggedright\arraybackslash}p{1.5in} </span>
-<span id="cb6-3"><a href="#cb6-3"></a>  &gt;{\raggedright\arraybackslash}p{2.5in}</span>
-<span id="cb6-4"><a href="#cb6-4"></a>  &gt;{\raggedleft\arraybackslash}p{2.5in} </span>
-<span id="cb6-5"><a href="#cb6-5"></a>}</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p><code>{latex}} \begin{tabularx}{\textwidth}{%   &gt;{\raggedright\arraybackslash}p{1.5in}    &gt;{\raggedright\arraybackslash}p{2.5in}   &gt;{\raggedleft\arraybackslash}p{2.5in}  }</code></p>
 <section id="alignment" class="level3">
 <h3 class="anchored" data-anchor-id="alignment">Alignment</h3>
 <ul>
@@ -439,21 +388,22 @@ Do not fight LaTeX
 <section id="linebreak-after-caption" class="level2">
 <h2 class="anchored" data-anchor-id="linebreak-after-caption">Linebreak after caption</h2>
 <p>Add <strong>\tabularnewline</strong> before you start adding rows to the table. Like this.</p>
-<div class="sourceCode" id="cb7"><pre class="sourceCode numberSource {latex}} number-lines code-with-copy"><code class="sourceCode"><span id="cb7-1"><a href="#cb7-1"></a></span>
-<span id="cb7-2"><a href="#cb7-2"></a>  &gt;{\raggedright\arraybackslash}p{1.5in} </span>
-<span id="cb7-3"><a href="#cb7-3"></a>  &gt;{\raggedright\arraybackslash}p{2.5in}</span>
-<span id="cb7-4"><a href="#cb7-4"></a>  &gt;{\raggedleft\arraybackslash}p{2.5in} </span>
-<span id="cb7-5"><a href="#cb7-5"></a>}</span>
-<span id="cb7-6"><a href="#cb7-6"></a>\tabularnewline</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
-</section>
-<section id="rows" class="level2">
-<h2 class="anchored" data-anchor-id="rows">Rows</h2>
-<ul>
-<li>Each cell is separated by an <strong>ampersand (&amp;).</strong></li>
-<li>Each row ends with two backslashes (linebreak): <strong>\\</strong></li>
-</ul>
-<p>Here is an example.</p>
-<div class="sourceCode" id="cb8"><pre class="sourceCode numberSource {latex}} number-lines code-with-copy"><code class="sourceCode"><span id="cb8-1"><a href="#cb8-1"></a>first cell content &amp; second cell content &amp; third cell content \\</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p>```{latex}}</p>
+<blockquote class="blockquote">
+<p>{</p>
+<p>}p{1.5in} {</p>
+<p>}p{2.5in} {}p{2.5in} } </p>
+</blockquote>
+<pre><code>
+## Rows
+
+-   Each cell is separated by an **ampersand (&amp;).**
+-   Each row ends with two backslashes (linebreak): **\\\\**
+
+Here is an example.
+
+```{latex}}
+first cell content &amp; second cell content &amp; third cell content \\</code></pre>
 </section>
 <section id="borders" class="level2">
 <h2 class="anchored" data-anchor-id="borders">Borders</h2>
@@ -464,59 +414,51 @@ Do not fight LaTeX
 <li><strong>\cline{}</strong> for a line that doesn’t go across the entire table but just for a specific set of columns. For example, \cline{2-3} will draw a line only for columns 2 and 3.</li>
 </ul>
 <p>Here is an example. Note that the \textbf{} is used to make the column header bold, which is the standard practice for CJILS manuscript.</p>
-<div class="sourceCode" id="cb9"><pre class="sourceCode numberSource {latex}} number-lines code-with-copy"><code class="sourceCode"><span id="cb9-1"><a href="#cb9-1"></a>\toprule</span>
-<span id="cb9-2"><a href="#cb9-2"></a>\textbf{First name} &amp; \textbf{Last name} &amp; \textbf{Date of birth} \\</span>
-<span id="cb9-3"><a href="#cb9-3"></a>\midrule</span>
-<span id="cb9-4"><a href="#cb9-4"></a>John &amp; Smith &amp; July 14, 1975 \\</span>
-<span id="cb9-5"><a href="#cb9-5"></a>Mary &amp; Robinson &amp; March 6, 1979 \\</span>
-<span id="cb9-6"><a href="#cb9-6"></a>\bottomrule</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p><code>{latex}} \toprule \textbf{First name} &amp; \textbf{Last name} &amp; \textbf{Date of birth} \\ \midrule John &amp; Smith &amp; July 14, 1975 \\ Mary &amp; Robinson &amp; March 6, 1979 \\ \bottomrule</code></p>
 </section>
 <section id="merging-rows-and-columns" class="level2">
 <h2 class="anchored" data-anchor-id="merging-rows-and-columns">Merging rows and columns</h2>
 <section id="merging-columns" class="level3">
 <h3 class="anchored" data-anchor-id="merging-columns">Merging columns</h3>
 <p>If you want for a cell to span two columns, you can do this with <strong>\multicolumn{}{}{}</strong>. The first curly bracket is for the numbers of columns to span, the second is for alignment (l, c, or r), and the third is for the content. Here is an example where I merge the last two columns for the first row. The table has three columns, so every row should have two &amp;. However, we can see that the first row as only one &amp; and a cell spanning 2 columns.</p>
-<div class="sourceCode" id="cb10"><pre class="sourceCode numberSource {latex}} number-lines code-with-copy"><code class="sourceCode"><span id="cb10-1"><a href="#cb10-1"></a>  \begin{tabular}{</span>
-<span id="cb10-2"><a href="#cb10-2"></a>    &gt;{\raggedright\arraybackslash}p{5.25cm}</span>
-<span id="cb10-3"><a href="#cb10-3"></a>    &gt;{\raggedleft\arraybackslash}p{1cm}</span>
-<span id="cb10-4"><a href="#cb10-4"></a>    &gt;{\raggedleft\arraybackslash}p{1cm}</span>
-<span id="cb10-5"><a href="#cb10-5"></a>  }</span>
-<span id="cb10-6"><a href="#cb10-6"></a>  \toprule</span>
-<span id="cb10-7"><a href="#cb10-7"></a>   &amp; \multicolumn{2}{r}{Publication} \\</span>
-<span id="cb10-8"><a href="#cb10-8"></a>  Country &amp; N &amp; Pct. \\</span>
-<span id="cb10-9"><a href="#cb10-9"></a>  \midrule</span>
-<span id="cb10-10"><a href="#cb10-10"></a>  Canada &amp; 20 &amp; 80\% \\</span>
-<span id="cb10-11"><a href="#cb10-11"></a>  United States &amp; 5 &amp; 20\% \\</span>
-<span id="cb10-12"><a href="#cb10-12"></a>  \bottomrule</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p><code>{latex}}   \begin{tabular}{     &gt;{\raggedright\arraybackslash}p{5.25cm}     &gt;{\raggedleft\arraybackslash}p{1cm}     &gt;{\raggedleft\arraybackslash}p{1cm}   }   \toprule    &amp; \multicolumn{2}{r}{Publication} \\   Country &amp; N &amp; Pct. \\   \midrule   Canada &amp; 20 &amp; 80\% \\   United States &amp; 5 &amp; 20\% \\   \bottomrule</code></p>
 </section>
 <section id="merging-rows" class="level3">
 <h3 class="anchored" data-anchor-id="merging-rows">Merging rows</h3>
 <p>Merging rows kind of works the same way with <strong>\multirow{number of rows}{*}{content}</strong>.I’m not too sure what the star does, but it’s normally there.</p>
-<div class="sourceCode" id="cb11"><pre class="sourceCode numberSource {latex}} number-lines code-with-copy"><code class="sourceCode"><span id="cb11-1"><a href="#cb11-1"></a>  \toprule</span>
-<span id="cb11-2"><a href="#cb11-2"></a>  \multirow{2}{*}{Country} &amp; \multicolumn{2}{r}{Publication} \\</span>
-<span id="cb11-3"><a href="#cb11-3"></a>  &amp; N &amp; Pct. \\</span>
-<span id="cb11-4"><a href="#cb11-4"></a>  \midrule</span>
-<span id="cb11-5"><a href="#cb11-5"></a>  Canada &amp; 20 &amp; 80\% \\</span>
-<span id="cb11-6"><a href="#cb11-6"></a>  United States &amp; 5 &amp; 20\% \\</span>
-<span id="cb11-7"><a href="#cb11-7"></a>  \bottomrule</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p><code>{latex}}   \toprule   \multirow{2}{*}{Country} &amp; \multicolumn{2}{r}{Publication} \\   &amp; N &amp; Pct. \\   \midrule   Canada &amp; 20 &amp; 80\% \\   United States &amp; 5 &amp; 20\% \\   \bottomrule</code></p>
 </section>
 </section>
 <section id="notes" class="level2">
 <h2 class="anchored" data-anchor-id="notes">Notes</h2>
 <p>Adding footnotes to a table is done manually, by adding the a superscript in the cell that will refer to the note, and then adding a row that spans all columns at the end of the table. Note that the <strong>\\[-1.75ex]</strong> is there to add a small space between the last column and the footnote.</p>
-<div class="sourceCode" id="cb12"><pre class="sourceCode numberSource {latex}} number-lines code-with-copy"><code class="sourceCode"><span id="cb12-1"><a href="#cb12-1"></a>\toprule</span>
-<span id="cb12-2"><a href="#cb12-2"></a>\textbf{First name} &amp; \textbf{Last name} &amp; \textbf{Date of birth}</span>
-<span id="cb12-3"><a href="#cb12-3"></a>\bottomrule\textit{\textsuperscript{*}} \\</span>
-<span id="cb12-4"><a href="#cb12-4"></a>\midrule</span>
-<span id="cb12-5"><a href="#cb12-5"></a>John &amp; Smith &amp; July 14, 1975 \\</span>
-<span id="cb12-6"><a href="#cb12-6"></a>Mary &amp; Robinson &amp; March 6, 1979 \\</span>
-<span id="cb12-7"><a href="#cb12-7"></a>\bottomrule</span>
-<span id="cb12-8"><a href="#cb12-8"></a>\\[-1.75ex]</span>
-<span id="cb12-9"><a href="#cb12-9"></a>\multicolumn{3}{l}{\textsuperscript{*}This is a table not related to the date of birth column.} \\</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
-</section>
-<section id="putting-it-all-together" class="level2">
-<h2 class="anchored" data-anchor-id="putting-it-all-together">Putting it all together</h2>
-<p><code>qzlbyxzlhttps://www.crossref.org/documentation/register-maintain-records/verify-your-registration/troubleshooting-submissions/} \begin{table}   \caption{Distribution of CJILS publications by country}   \label{test}   \begin{tabular}{     &gt;{\raggedright\arraybackslash}p{5.25cm}     &gt;{\raggedleft\arraybackslash}p{1cm}     &gt;{\raggedleft\arraybackslash}p{1cm}   }   \\   \toprule   \multirow{2}[b]{*}[-1.75ex]{Country} &amp; \multicolumn{2}{r}{Publication\textsuperscript{*}} \\   \cline{2-3}   \\[-1.75ex]   &amp; N &amp; Pct. \\   \midrule   Canada &amp; 20 &amp; 80\% \\   United States &amp; 5 &amp; 20\% \\   \bottomrule   \\[-1.75ex]   \multicolumn{3}{l}{\textsuperscript{*}Only includes research articles.}   \end{tabular} \end{table}</code></p>
+<p>```{latex}} &amp; &amp; \ John &amp; Smith &amp; July 14, 1975 \ Mary &amp; Robinson &amp; March 6, 1979 \ \[-1.75ex] \</p>
+<pre><code>
+## Putting it all together
+
+```{latex}}https://www.crossref.org/documentation/register-maintain-records/verify-your-registration/troubleshooting-submissions/}
+\begin{table}
+  \caption{Distribution of CJILS publications by country}
+  \label{test}
+  \begin{tabular}{
+    &gt;{\raggedright\arraybackslash}p{5.25cm}
+    &gt;{\raggedleft\arraybackslash}p{1cm}
+    &gt;{\raggedleft\arraybackslash}p{1cm}
+  }
+  \\
+  \toprule
+  \multirow{2}[b]{*}[-1.75ex]{Country} &amp; \multicolumn{2}{r}{Publication\textsuperscript{*}} \\
+  \cline{2-3}
+  \\[-1.75ex]
+  &amp; N &amp; Pct. \\
+  \midrule
+  Canada &amp; 20 &amp; 80\% \\
+  United States &amp; 5 &amp; 20\% \\
+  \bottomrule
+  \\[-1.75ex]
+  \multicolumn{3}{l}{\textsuperscript{*}Only includes research articles.}
+  \end{tabular}
+\end{table}</code></pre>
 </section>
 <section id="tips-and-tricks-1" class="level2">
 <h2 class="anchored" data-anchor-id="tips-and-tricks-1">Tips and tricks</h2>
@@ -532,9 +474,13 @@ Do not fight LaTeX
 [paste your code here.]</p>
 </blockquote>
 <p>Of course, you can be more specific about the issue.</p>
-
-
 </section>
+</section>
+<section id="resources" class="level2">
+<h2 class="anchored" data-anchor-id="resources">Resources</h2>
+<p><a href="https://en.wikibooks.org/wiki/LaTeX">LateX book on WikiBooks</a>- an excellent resource for not only tables but other LateX needs.</p>
+
+
 </section>
 
 </main> <!-- /main -->

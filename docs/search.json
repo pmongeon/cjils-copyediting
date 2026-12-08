@@ -519,7 +519,7 @@
     "href": "tables.html",
     "title": "Tables",
     "section": "",
-    "text": "Single Column Table\nThis page is for working with tables in Overleaf / Latex. ## One vs two column tables",
+    "text": "Single Column Table\nThis page is for working with tables in Overleaf / Latex. ## One vs two column tables\n{latex}} \\begin{table}   \\begin{tabular}   \\end{tabular} \\end{table}",
     "crumbs": [
       "LaTeX",
       "Tables"
@@ -530,7 +530,7 @@
     "href": "tables.html#table-position",
     "title": "Tables",
     "section": "Table Position",
-    "text": "Table Position\nLaTeX will not always put your table exactly where you placed it in the text due to its internal layout rules. If the default position is not ideal, you can attempt giving LaTeX some instructions to better position the table.\nIf you’re happy with the table placement, you don’t have to do anything.\n\nSpecifiers\n\n\n\n\n\n\n\nSpecifier\nMeaning\n\n\n\n\nh\nPlace the table here, roughly at the current location\n\n\nt\nPlace the table at the top of the page\n\n\nb\nPlace the table at the bottom of the page\n\n\np\nPlace the table on a separate page for floats only\n\n\n!\nOverride LaTeX’s internal float placement rules\n\n\nH\nPlace the table exactly here (requires float package)\n\n\n\n\n\nExample\n\\begin{table*}\n  \\begin{longtable}\n  \\end{longtable}\n\\end{table*}\n\n\nTips and tricks\n\nYou can combine them (e.g.,[htbp!] )to give LaTeX flexibility while nudging it toward your preferred location.\nIt is recommended not to use [h] alone, as it can sometimes be ignored. Prefer [ht] or [htbp].\n\n\n\n\n\n\n\nDo not fight LaTeX\n\n\n\nOften, you might find that latex is not at all cooperating with you when it comes to positioning tables. My advice is to not die on that hill. Your table is showing up somewhere in the document. It looks good, but it’s not where you want it, so you spend a few minutes trying different strategies to move it to a better spot. No luck? Just move on.",
+    "text": "Table Position\nLaTeX will not always put your table exactly where you placed it in the text due to its internal layout rules. If the default position is not ideal, you can attempt giving LaTeX some instructions to better position the table.\nIf you’re happy with the table placement, you don’t have to do anything.\n\nSpecifiers\n\n\n\n\n\n\n\nSpecifier\nMeaning\n\n\n\n\nh\nPlace the table here, roughly at the current location\n\n\nt\nPlace the table at the top of the page\n\n\nb\nPlace the table at the bottom of the page\n\n\np\nPlace the table on a separate page for floats only\n\n\n!\nOverride LaTeX’s internal float placement rules\n\n\nH\nPlace the table exactly here (requires float package)\n\n\n\n\n\nExample\n{latex}} \\begin{table*}   \\begin{longtable}   \\end{longtable} \\end{table*}\n\n\nTips and tricks\n\nYou can combine them (e.g.,[htbp!] )to give LaTeX flexibility while nudging it toward your preferred location.\nIt is recommended not to use [h] alone, as it can sometimes be ignored. Prefer [ht] or [htbp].\n\n\n\n\n\n\n\nDo not fight LaTeX\n\n\n\nOften, you might find that latex is not at all cooperating with you when it comes to positioning tables. My advice is to not die on that hill. Your table is showing up somewhere in the document. It looks good, but it’s not where you want it, so you spend a few minutes trying different strategies to move it to a better spot. No luck? Just move on.",
     "crumbs": [
       "LaTeX",
       "Tables"
@@ -541,7 +541,7 @@
     "href": "tables.html#caption",
     "title": "Tables",
     "section": "Caption",
-    "text": "Caption\nThe caption is the first element in the table.\n\\caption{\\label{tbl-mytable}\\textit{title of the table goes here}}",
+    "text": "Caption\nThe caption is the first element in the table.\n{latex}} \\caption{\\label{tbl-mytable}\\textit{title of the table goes here}}",
     "crumbs": [
       "LaTeX",
       "Tables"
@@ -552,7 +552,7 @@
     "href": "tables.html#columns",
     "title": "Tables",
     "section": "Columns",
-    "text": "Columns\n\\begin{tabularx}{\\textwidth}{%\n  &gt;{\\raggedright\\arraybackslash}p{1.5in} \n  &gt;{\\raggedright\\arraybackslash}p{2.5in}\n  &gt;{\\raggedleft\\arraybackslash}p{2.5in} \n}\n\nAlignment\n\nleft: \\raggedright\\arraybackslash\ncenter: \\centeringt\\arraybackslash\nright: \\raggedleftt\\arraybackslash\n\n\n\nColumn width\nthe {\\textwidth} part of the code above ensures sets your table to cover the whole horizontal space it has available.\nThe dimentions indicated in the format p{1.5in} is the part that actually sets the width of the column. You should make sure that the column width is optimal for the content, and that the total of all the column width is equal to the witdth of the horizontal space availabe.\nFor single column table, the total available space is 8.65cm or 3.41in. For a two-column table, the total available space is about 16.51cm or 6.5in. As you can see in the latex code above, the total for the three column is actually 6.5 inches because the table is spanning two columns (as indicated by the use of tabularx.",
+    "text": "Columns\n{latex}} \\begin{tabularx}{\\textwidth}{%   &gt;{\\raggedright\\arraybackslash}p{1.5in}    &gt;{\\raggedright\\arraybackslash}p{2.5in}   &gt;{\\raggedleft\\arraybackslash}p{2.5in}  }\n\nAlignment\n\nleft: \\raggedright\\arraybackslash\ncenter: \\centeringt\\arraybackslash\nright: \\raggedleftt\\arraybackslash\n\n\n\nColumn width\nthe {\\textwidth} part of the code above ensures sets your table to cover the whole horizontal space it has available.\nThe dimentions indicated in the format p{1.5in} is the part that actually sets the width of the column. You should make sure that the column width is optimal for the content, and that the total of all the column width is equal to the witdth of the horizontal space availabe.\nFor single column table, the total available space is 8.65cm or 3.41in. For a two-column table, the total available space is about 16.51cm or 6.5in. As you can see in the latex code above, the total for the three column is actually 6.5 inches because the table is spanning two columns (as indicated by the use of tabularx.",
     "crumbs": [
       "LaTeX",
       "Tables"
@@ -563,18 +563,7 @@
     "href": "tables.html#linebreak-after-caption",
     "title": "Tables",
     "section": "Linebreak after caption",
-    "text": "Linebreak after caption\nAdd \\tabularnewline before you start adding rows to the table. Like this.\n\n  &gt;{\\raggedright\\arraybackslash}p{1.5in} \n  &gt;{\\raggedright\\arraybackslash}p{2.5in}\n  &gt;{\\raggedleft\\arraybackslash}p{2.5in} \n}\n\\tabularnewline",
-    "crumbs": [
-      "LaTeX",
-      "Tables"
-    ]
-  },
-  {
-    "objectID": "tables.html#rows",
-    "href": "tables.html#rows",
-    "title": "Tables",
-    "section": "Rows",
-    "text": "Rows\n\nEach cell is separated by an ampersand (&).\nEach row ends with two backslashes (linebreak): \\\\\n\nHere is an example.\nfirst cell content & second cell content & third cell content \\\\",
+    "text": "Linebreak after caption\nAdd \\tabularnewline before you start adding rows to the table. Like this.\n```{latex}}\n\n{\n}p{1.5in} {\n}p{2.5in} {}p{2.5in} } \n\n\n## Rows\n\n-   Each cell is separated by an **ampersand (&).**\n-   Each row ends with two backslashes (linebreak): **\\\\\\\\**\n\nHere is an example.\n\n```{latex}}\nfirst cell content & second cell content & third cell content \\\\",
     "crumbs": [
       "LaTeX",
       "Tables"
@@ -585,7 +574,7 @@
     "href": "tables.html#borders",
     "title": "Tables",
     "section": "Borders",
-    "text": "Borders\n\n\\toprule for the boder at the top of the table.\n\\midrule for the border below the header row.\n\\bottomrule for the border at the end of the table.\n\\cline{} for a line that doesn’t go across the entire table but just for a specific set of columns. For example, \\cline{2-3} will draw a line only for columns 2 and 3.\n\nHere is an example. Note that the \\textbf{} is used to make the column header bold, which is the standard practice for CJILS manuscript.\n\\toprule\n\\textbf{First name} & \\textbf{Last name} & \\textbf{Date of birth} \\\\\n\\midrule\nJohn & Smith & July 14, 1975 \\\\\nMary & Robinson & March 6, 1979 \\\\\n\\bottomrule",
+    "text": "Borders\n\n\\toprule for the boder at the top of the table.\n\\midrule for the border below the header row.\n\\bottomrule for the border at the end of the table.\n\\cline{} for a line that doesn’t go across the entire table but just for a specific set of columns. For example, \\cline{2-3} will draw a line only for columns 2 and 3.\n\nHere is an example. Note that the \\textbf{} is used to make the column header bold, which is the standard practice for CJILS manuscript.\n{latex}} \\toprule \\textbf{First name} & \\textbf{Last name} & \\textbf{Date of birth} \\\\ \\midrule John & Smith & July 14, 1975 \\\\ Mary & Robinson & March 6, 1979 \\\\ \\bottomrule",
     "crumbs": [
       "LaTeX",
       "Tables"
@@ -596,7 +585,7 @@
     "href": "tables.html#merging-rows-and-columns",
     "title": "Tables",
     "section": "Merging rows and columns",
-    "text": "Merging rows and columns\n\nMerging columns\nIf you want for a cell to span two columns, you can do this with \\multicolumn{}{}{}. The first curly bracket is for the numbers of columns to span, the second is for alignment (l, c, or r), and the third is for the content. Here is an example where I merge the last two columns for the first row. The table has three columns, so every row should have two &. However, we can see that the first row as only one & and a cell spanning 2 columns.\n  \\begin{tabular}{\n    &gt;{\\raggedright\\arraybackslash}p{5.25cm}\n    &gt;{\\raggedleft\\arraybackslash}p{1cm}\n    &gt;{\\raggedleft\\arraybackslash}p{1cm}\n  }\n  \\toprule\n   & \\multicolumn{2}{r}{Publication} \\\\\n  Country & N & Pct. \\\\\n  \\midrule\n  Canada & 20 & 80\\% \\\\\n  United States & 5 & 20\\% \\\\\n  \\bottomrule\n\n\nMerging rows\nMerging rows kind of works the same way with \\multirow{number of rows}{*}{content}.I’m not too sure what the star does, but it’s normally there.\n  \\toprule\n  \\multirow{2}{*}{Country} & \\multicolumn{2}{r}{Publication} \\\\\n  & N & Pct. \\\\\n  \\midrule\n  Canada & 20 & 80\\% \\\\\n  United States & 5 & 20\\% \\\\\n  \\bottomrule",
+    "text": "Merging rows and columns\n\nMerging columns\nIf you want for a cell to span two columns, you can do this with \\multicolumn{}{}{}. The first curly bracket is for the numbers of columns to span, the second is for alignment (l, c, or r), and the third is for the content. Here is an example where I merge the last two columns for the first row. The table has three columns, so every row should have two &. However, we can see that the first row as only one & and a cell spanning 2 columns.\n{latex}}   \\begin{tabular}{     &gt;{\\raggedright\\arraybackslash}p{5.25cm}     &gt;{\\raggedleft\\arraybackslash}p{1cm}     &gt;{\\raggedleft\\arraybackslash}p{1cm}   }   \\toprule    & \\multicolumn{2}{r}{Publication} \\\\   Country & N & Pct. \\\\   \\midrule   Canada & 20 & 80\\% \\\\   United States & 5 & 20\\% \\\\   \\bottomrule\n\n\nMerging rows\nMerging rows kind of works the same way with \\multirow{number of rows}{*}{content}.I’m not too sure what the star does, but it’s normally there.\n{latex}}   \\toprule   \\multirow{2}{*}{Country} & \\multicolumn{2}{r}{Publication} \\\\   & N & Pct. \\\\   \\midrule   Canada & 20 & 80\\% \\\\   United States & 5 & 20\\% \\\\   \\bottomrule",
     "crumbs": [
       "LaTeX",
       "Tables"
@@ -607,18 +596,7 @@
     "href": "tables.html#notes",
     "title": "Tables",
     "section": "Notes",
-    "text": "Notes\nAdding footnotes to a table is done manually, by adding the a superscript in the cell that will refer to the note, and then adding a row that spans all columns at the end of the table. Note that the \\\\[-1.75ex] is there to add a small space between the last column and the footnote.\n\\toprule\n\\textbf{First name} & \\textbf{Last name} & \\textbf{Date of birth}\n\\bottomrule\\textit{\\textsuperscript{*}} \\\\\n\\midrule\nJohn & Smith & July 14, 1975 \\\\\nMary & Robinson & March 6, 1979 \\\\\n\\bottomrule\n\\\\[-1.75ex]\n\\multicolumn{3}{l}{\\textsuperscript{*}This is a table not related to the date of birth column.} \\\\",
-    "crumbs": [
-      "LaTeX",
-      "Tables"
-    ]
-  },
-  {
-    "objectID": "tables.html#putting-it-all-together",
-    "href": "tables.html#putting-it-all-together",
-    "title": "Tables",
-    "section": "Putting it all together",
-    "text": "Putting it all together\nqzlbyxzlhttps://www.crossref.org/documentation/register-maintain-records/verify-your-registration/troubleshooting-submissions/} \\begin{table}   \\caption{Distribution of CJILS publications by country}   \\label{test}   \\begin{tabular}{     &gt;{\\raggedright\\arraybackslash}p{5.25cm}     &gt;{\\raggedleft\\arraybackslash}p{1cm}     &gt;{\\raggedleft\\arraybackslash}p{1cm}   }   \\\\   \\toprule   \\multirow{2}[b]{*}[-1.75ex]{Country} & \\multicolumn{2}{r}{Publication\\textsuperscript{*}} \\\\   \\cline{2-3}   \\\\[-1.75ex]   & N & Pct. \\\\   \\midrule   Canada & 20 & 80\\% \\\\   United States & 5 & 20\\% \\\\   \\bottomrule   \\\\[-1.75ex]   \\multicolumn{3}{l}{\\textsuperscript{*}Only includes research articles.}   \\end{tabular} \\end{table}",
+    "text": "Notes\nAdding footnotes to a table is done manually, by adding the a superscript in the cell that will refer to the note, and then adding a row that spans all columns at the end of the table. Note that the \\\\[-1.75ex] is there to add a small space between the last column and the footnote.\n```{latex}} & & \\ John & Smith & July 14, 1975 \\ Mary & Robinson & March 6, 1979 \\ \\[-1.75ex] \\\n\n## Putting it all together\n\n```{latex}}https://www.crossref.org/documentation/register-maintain-records/verify-your-registration/troubleshooting-submissions/}\n\\begin{table}\n  \\caption{Distribution of CJILS publications by country}\n  \\label{test}\n  \\begin{tabular}{\n    &gt;{\\raggedright\\arraybackslash}p{5.25cm}\n    &gt;{\\raggedleft\\arraybackslash}p{1cm}\n    &gt;{\\raggedleft\\arraybackslash}p{1cm}\n  }\n  \\\\\n  \\toprule\n  \\multirow{2}[b]{*}[-1.75ex]{Country} & \\multicolumn{2}{r}{Publication\\textsuperscript{*}} \\\\\n  \\cline{2-3}\n  \\\\[-1.75ex]\n  & N & Pct. \\\\\n  \\midrule\n  Canada & 20 & 80\\% \\\\\n  United States & 5 & 20\\% \\\\\n  \\bottomrule\n  \\\\[-1.75ex]\n  \\multicolumn{3}{l}{\\textsuperscript{*}Only includes research articles.}\n  \\end{tabular}\n\\end{table}",
     "crumbs": [
       "LaTeX",
       "Tables"
@@ -630,6 +608,17 @@
     "title": "Tables",
     "section": "Tips and tricks",
     "text": "Tips and tricks\n\nCopy pasting from Word\nYou don’t need to design your table from scratch, when in visual mode in Overleaf, you can copy and paste the table from word and you will just have to edit the automatically generated code rather than starting from scratch. This can save a lot of time.\n\n\nCopilot\nCopilot (or other AI tools I would imagine) can help you fix your table…. it’s not working. Copy your entire code from \\begin{table} to \\end{table} in a prompt that looks like this:\n\nThis does not work:\n[paste your code here.]\n\nOf course, you can be more specific about the issue.",
+    "crumbs": [
+      "LaTeX",
+      "Tables"
+    ]
+  },
+  {
+    "objectID": "tables.html#resources",
+    "href": "tables.html#resources",
+    "title": "Tables",
+    "section": "Resources",
+    "text": "Resources\nLateX book on WikiBooks- an excellent resource for not only tables but other LateX needs.",
     "crumbs": [
       "LaTeX",
       "Tables"

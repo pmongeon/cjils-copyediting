@@ -1,35 +1,20 @@
 # Tables {.unnumbered}
-This page is for working with tables in Overleaf / Latex. 
-## One vs two column tables
+
+This page is for working with tables in Overleaf / Latex. \## One vs two column tables
 
 ### Single Column Table
 
-```{latex}}
-\begin{table}
-  \begin{tabular}
-  \end{tabular}
-\end{table}
-```
+`{latex}} \begin{table}   \begin{tabular}   \end{tabular} \end{table}`
 
 ### Two-Column Table
 
-```{latex}}
-\begin{table*}
-  \begin{tabularx}
-  \end{tabularx}
-\end{table*}
-```
+`{latex}} \begin{table*}   \begin{tabularx}   \end{tabularx} \end{table*}`
 
 ### Long Tables
 
 #### Two column
 
-```{latex}}
-\begin{table*}
-  \begin{longtable}
-  \end{longtable}
-\end{table*}
-```
+`{latex}} \begin{table*}   \begin{longtable}   \end{longtable} \end{table*}`
 
 ## Table Position
 
@@ -50,12 +35,7 @@ If you're happy with the table placement, you don't have to do anything.
 
 ### Example
 
-```{latex}}
-\begin{table*}
-  \begin{longtable}
-  \end{longtable}
-\end{table*}
-```
+`{latex}} \begin{table*}   \begin{longtable}   \end{longtable} \end{table*}`
 
 ### Tips and tricks
 
@@ -73,19 +53,11 @@ Often, you might find that latex is not at all cooperating with you when it come
 
 The caption is the first element in the table.
 
-```{latex}}
-\caption{\label{tbl-mytable}\textit{title of the table goes here}}
-```
+`{latex}} \caption{\label{tbl-mytable}\textit{title of the table goes here}}`
 
 ## Columns
 
-```{latex}}
-\begin{tabularx}{\textwidth}{%
-  >{\raggedright\arraybackslash}p{1.5in} 
-  >{\raggedright\arraybackslash}p{2.5in}
-  >{\raggedleft\arraybackslash}p{2.5in} 
-}
-```
+`{latex}} \begin{tabularx}{\textwidth}{%   >{\raggedright\arraybackslash}p{1.5in}    >{\raggedright\arraybackslash}p{2.5in}   >{\raggedleft\arraybackslash}p{2.5in}  }`
 
 ### Alignment
 
@@ -105,14 +77,19 @@ For single column table, the total available space is **8.65cm** or **3.41in**. 
 
 Add **\\tabularnewline** before you start adding rows to the table. Like this.
 
-```{latex}}
+\`\`\`{latex}}
 
-  >{\raggedright\arraybackslash}p{1.5in} 
-  >{\raggedright\arraybackslash}p{2.5in}
-  >{\raggedleft\arraybackslash}p{2.5in} 
-}
-\tabularnewline
-```
+> {
+>
+> \raggedright
+>
+> \arraybackslash}p{1.5in} {
+>
+> \raggedright
+>
+> \arraybackslash}p{2.5in} {\raggedleft\arraybackslash}p{2.5in} } \tabularnewline
+
+```         
 
 ## Rows
 
@@ -134,14 +111,7 @@ first cell content & second cell content & third cell content \\
 
 Here is an example. Note that the \\textbf{} is used to make the column header bold, which is the standard practice for CJILS manuscript.
 
-```{latex}}
-\toprule
-\textbf{First name} & \textbf{Last name} & \textbf{Date of birth} \\
-\midrule
-John & Smith & July 14, 1975 \\
-Mary & Robinson & March 6, 1979 \\
-\bottomrule
-```
+`{latex}} \toprule \textbf{First name} & \textbf{Last name} & \textbf{Date of birth} \\ \midrule John & Smith & July 14, 1975 \\ Mary & Robinson & March 6, 1979 \\ \bottomrule`
 
 ## Merging rows and columns
 
@@ -149,51 +119,21 @@ Mary & Robinson & March 6, 1979 \\
 
 If you want for a cell to span two columns, you can do this with **\\multicolumn{}{}{}**. The first curly bracket is for the numbers of columns to span, the second is for alignment (l, c, or r), and the third is for the content. Here is an example where I merge the last two columns for the first row. The table has three columns, so every row should have two &. However, we can see that the first row as only one & and a cell spanning 2 columns.
 
-```{latex}}
-  \begin{tabular}{
-    >{\raggedright\arraybackslash}p{5.25cm}
-    >{\raggedleft\arraybackslash}p{1cm}
-    >{\raggedleft\arraybackslash}p{1cm}
-  }
-  \toprule
-   & \multicolumn{2}{r}{Publication} \\
-  Country & N & Pct. \\
-  \midrule
-  Canada & 20 & 80\% \\
-  United States & 5 & 20\% \\
-  \bottomrule
-```
+`{latex}}   \begin{tabular}{     >{\raggedright\arraybackslash}p{5.25cm}     >{\raggedleft\arraybackslash}p{1cm}     >{\raggedleft\arraybackslash}p{1cm}   }   \toprule    & \multicolumn{2}{r}{Publication} \\   Country & N & Pct. \\   \midrule   Canada & 20 & 80\% \\   United States & 5 & 20\% \\   \bottomrule`
 
 ### Merging rows
 
 Merging rows kind of works the same way with **\\multirow{number of rows}{\*}{content}**.I'm not too sure what the star does, but it's normally there.
 
-```{latex}}
-  \toprule
-  \multirow{2}{*}{Country} & \multicolumn{2}{r}{Publication} \\
-  & N & Pct. \\
-  \midrule
-  Canada & 20 & 80\% \\
-  United States & 5 & 20\% \\
-  \bottomrule
-```
+`{latex}}   \toprule   \multirow{2}{*}{Country} & \multicolumn{2}{r}{Publication} \\   & N & Pct. \\   \midrule   Canada & 20 & 80\% \\   United States & 5 & 20\% \\   \bottomrule`
 
 ## Notes
 
 Adding footnotes to a table is done manually, by adding the a superscript in the cell that will refer to the note, and then adding a row that spans all columns at the end of the table. Note that the **\\\\\[-1.75ex\]** is there to add a small space between the last column and the footnote.
 
-```{latex}}
-\toprule
-\textbf{First name} & \textbf{Last name} & \textbf{Date of birth}
-\bottomrule\textit{\textsuperscript{*}} \\
-\midrule
-John & Smith & July 14, 1975 \\
-Mary & Robinson & March 6, 1979 \\
-\bottomrule
-\\[-1.75ex]
-\multicolumn{3}{l}{\textsuperscript{*}This is a table not related to the date of birth column.} \\
+\`\`\`{latex}} \toprule \textbf{First name} & \textbf{Last name} & \textbf{Date of birth} \bottomrule\textit{\textsuperscript{*}} \\ \midrule John & Smith & July 14, 1975 \\ Mary & Robinson & March 6, 1979 \\ \bottomrule \\\[-1.75ex\] \multicolumn{3}{l}{\textsuperscript{*}This is a table not related to the date of birth column.} \\
 
-```
+```         
 
 ## Putting it all together
 
@@ -236,3 +176,7 @@ Copilot (or other AI tools I would imagine) can help you fix your table.... it's
 > \[paste your code here.\]
 
 Of course, you can be more specific about the issue.
+
+## Resources
+
+[LateX book on WikiBooks](https://en.wikibooks.org/wiki/LaTeX)- an excellent resource for not only tables but other LateX needs.
