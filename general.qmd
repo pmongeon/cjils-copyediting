@@ -42,15 +42,17 @@ Our goal is to spread the workload as evenly as possible so you may receive subm
 
 4.  The Copyeditor prepares a clean, edited copy and notifies the Production Editor that it is ready for layout.
 
-5.  The Layout Editor will apply CJILS formatting and prepare a galley.
+5.  The Copyeditor Editor will create the layout in Overleaf, applyg CJILS formatting, and prepare a galley.
 
-6.  The proof will be sent to the author for review and returns the article back to the editors.
+6.  The proof will be sent to the author for review and returns the article back to the editors. Corrections may be made by the copyeditor and/or the journal manager
 
 7.  That proof will be sent to the Proofreader to scan for any copyediting or formatting errors and returns the article back to the editors.
 
-8.  The Layout Editor then makes any changes, prepares metadata, and prepares accessibility features.
+8.  Depending on the level of changes, either the copyeditor or journal manager makes any changes, prepares metadata, and prepares accessibility features. 
 
-9.  The article is ready for publication.
+9. A final proof is sent to the authors for approval
+
+10.  The article is ready for publication. A DOI and its metadata is registered.
 
 #### Production Timeline:
 
@@ -92,11 +94,14 @@ Track Changes (under Tools in the menu bar) enables the copyeditor to make inser
 
 #### Additional sections and links to add:
 
--   Notifying a copyeditor;
+####  Notifying a copyeditor
 
--   emailing through CJILS copyeding group in the Dal MS mail;
+Copyeditors can be notified of work available through the group 'CJILS copyediting' hosted on Dalhousie's 365 institutional account. [link](https://outlook.office.com/groups/dalu.onmicrosoft.com/cjilscopyediting/mail). Offers to copyedit should include the tier level and a copy of the anonymized text for consideration. 
 
--   assigning by tiers; French vs English versions;
+
+####  Assigning by tiers and French vs English versions
+
+Each manuscript is assigned a tier level by the production manager for the notification of copyediting work. Tier 1 is the easiest with few tables or figures, if any at all. Tier 2 requires more work, particularly in dealing with large tables, many figures, or long text. Tier 3 is the highest level, which includes tables that span pages, difficult figure arrangements, or exceptionally long text. 
 
 -   responsibilities of the copyeditor;
 
@@ -138,7 +143,6 @@ Use the comments tool in Adobe to request corrections. Provide "FORMATTING" inst
 
 From OJS 3.5...
 
-### 
 
 ## Publication
 
