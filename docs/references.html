@@ -256,7 +256,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
-  <li><a href="#tip-and-tricks" id="toc-tip-and-tricks" class="nav-link active" data-scroll-target="#tip-and-tricks">Tip and tricks</a></li>
+  <li><a href="#crossref-simple-text-query" id="toc-crossref-simple-text-query" class="nav-link active" data-scroll-target="#crossref-simple-text-query">Crossref Simple Text Query</a></li>
+  <li><a href="#tip-and-tricks" id="toc-tip-and-tricks" class="nav-link" data-scroll-target="#tip-and-tricks">Tip and tricks</a></li>
   </ul>
 </nav>
     </div>
@@ -284,22 +285,26 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 <p>references start with <strong>\begin{CSLReferences}{1}{}</strong> and end with <strong>\end{CSLReferences}</strong>.<br>
 Each reference is a <strong>\bititem{}</strong>. You can write a label for each reference (e.g.&nbsp;\bibitem{abedin2018}) but it`s not necessary. The references should be formatted according to the APA 7 format, manually (but see the tips and tricks below for a time saver).</p>
-<div class="sourceCode" id="cb1"><pre class="sourceCode numberSource {latex}} number-lines code-with-copy"><code class="sourceCode"><span id="cb1-1"><a href="#cb1-1"></a>\section{References}</span>
-<span id="cb1-2"><a href="#cb1-2"></a>\begin{CSLReferences}{1}{0}</span>
-<span id="cb1-3"><a href="#cb1-3"></a></span>
-<span id="cb1-4"><a href="#cb1-4"></a>\bibitem{}</span>
-<span id="cb1-5"><a href="#cb1-5"></a>Abedin, B., &amp; Babar, A. (2018). Institutional vs. non-institutional use of social media during emergency response: A case of Twitter in 2014 Australian bush fire. \textit{Information Systems Frontiers}, 20, 729–740. \url{https://doi.org/10.1007/s10796-017-9789-4}</span>
-<span id="cb1-6"><a href="#cb1-6"></a></span>
-<span id="cb1-7"><a href="#cb1-7"></a></span>
-<span id="cb1-8"><a href="#cb1-8"></a>\bibitem{}</span>
-<span id="cb1-9"><a href="#cb1-9"></a>Aldekhyyel, R., Binkheder, S., Aldekhyyel, S., Alhumaid, N., Hassounah, M., AlMogbel, A., &amp; Jamal, A. (2022). The Saudi ministries Twitter communication strategies during the COVID-19 pandemic: A qualitative content analysis study. \textit{Public Health in Practice}, 3, 100257. \url{https://doi.org/10.1016/j.puhip.2022.100257}</span>
-<span id="cb1-10"><a href="#cb1-10"></a></span>
-<span id="cb1-11"><a href="#cb1-11"></a>\end{CSLReferences}</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p>```{latex}}</p>
+<p>```</p>
+<p>Part of APA style is to prevent references from carrying across two columns or across a page. You may need to add a break before a reference to prevent it from being split across columns or pages. In this example from 24912 Ayik, the was used to provide space and push a reference to the next column or page.</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode numberSource latex number-lines code-with-copy"><code class="sourceCode latex"><span id="cb1-1"><a href="#cb1-1"></a><span class="fu">\bibitem</span>[<span class="fu">\citeproc</span>]{} </span>
+<span id="cb1-2"><a href="#cb1-2"></a>Apuke, O. D., Omar, B., <span class="fu">\&amp;</span> Tunca, E. A. (2023). Literacy Concepts as an Intervention Strategy for Improving Fake News Knowledge, Detection Skills, and Curtailing the Tendency to Share Fake News in Nigeria. <span class="fu">\textit</span>{Child <span class="fu">\&amp;</span> Youth Services},<span class="fu">\textit</span>{ 44}(1). <span class="fu">\href</span>{https://doi.org/10.1080/0145935X.2021.2024758}{https://doi.org/10.1080/0145935X.2021.2024758} </span>
+<span id="cb1-3"><a href="#cb1-3"></a><span class="fu">\break</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="img/reference_break.png" class="img-fluid quarto-figure quarto-figure-center figure-img"></p>
+</figure>
+</div>
+<section id="crossref-simple-text-query" class="level2">
+<h2 class="anchored" data-anchor-id="crossref-simple-text-query">Crossref Simple Text Query</h2>
+<p>You can paste each reference on its own line into the <a href="https://www.crossref.org/documentation/retrieve-metadata/simple-text-query/">Simple Text Query form</a> at Crossref’s website. This will match each reference to a DOI if it does not already have one. Be sure to maintain the resolver (https://doi.org/) before each DOI as this is an important part of each DOI being a persistent link. This is an easy way to make sure every reference has a DOI, if it exists.</p>
+</section>
 <section id="tip-and-tricks" class="level2">
 <h2 class="anchored" data-anchor-id="tip-and-tricks">Tip and tricks</h2>
 <p>You can give the list of references to Copilot and ask it to format it for you and even get the DOIs.</p>
 <blockquote class="blockquote">
-<p>Format this list of references in APA7 for latex using \CSLReferences. Also, get the DOI when its missing and include the DOI as a URL using \url{}:<br>
+<p>Format this list of references in APA7 for latex using \CSLReferences. Include the DOI as a URL using \url{}:<br>
 <br>
 [Paste your references here]</p>
 </blockquote>

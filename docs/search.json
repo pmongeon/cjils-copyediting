@@ -541,7 +541,7 @@
     "href": "figures.html#multiple-figures",
     "title": "Figures",
     "section": "Multiple figures",
-    "text": "Multiple figures\nOccassionally, we need to position multiple figures on a page that may have a common figure caption. In this example, there are 4 images that needed to be placed in a 2 x 2 arrangement at the top of the page.\n% ---- Figure 4 ------\n\n\\begin{figure*}[!t]\n    \\centering\n\n    \\begin{subfigure}[b]{0.4\\textwidth}\n        {\\centering\n        \\includegraphics[width=\\textwidth,keepaspectratio]{Figure1A.jpg}}\n        \\caption{Caption for Figure 1A.}\n    \\end{subfigure}\n\n    %\\hfill\n    \\vspace{0.2cm}\n\n    \\begin{subfigure}[b]{0.4\\textwidth}\n        {\\centering\n        \\includegraphics[width=\\textwidth,keepaspectratio]{Figure1B.jpg}}\n        \\caption{Caption for Figure 1B.}\n    \\end{subfigure}\n    %\\hfill\n    \\vspace{0.2cm}\n    \\hspace{0.2cm}\n    \\begin{subfigure}[b]{0.4\\textwidth}\n        {\\centering\n        \\includegraphics[width=\\textwidth,keepaspectratio]{Figure1C.jpg}}\n        \\caption{Caption for Figure 1C.}\n    \\end{subfigure}\n    \n    \\vspace{0.2cm}\n     \\begin{subfigure}[b]{0.4\\textwidth}\n        {\\centering\n        \\includegraphics[width=\\textwidth,keepaspectratio]{Figure1D.jpg}}\n        \\caption{Caption for Figure 1D.}\n    \\end{subfigure}\n\n    \\caption{}\n    \\label{fig:figure4}\n\\end{figure*}",
+    "text": "Multiple figures\nOccassionally, we need to position multiple figures on a page that may have a common figure caption. In this example, there are 4 images that needed to be placed in a 2 x 2 arrangement at the top of the page.\n% ---- Figure 4 ------\n\n\\begin{figure*}[!t]\n    \\centering\n\n    \\begin{subfigure}[b]{0.4\\textwidth}\n        {\\centering\n        \\includegraphics[width=\\textwidth,keepaspectratio]{Figure1A.jpg}}\n        \\caption{Caption for Figure 1A.}\n    \\end{subfigure}\n\n    %\\hfill\n    \\vspace{0.2cm}\n\n    \\begin{subfigure}[b]{0.4\\textwidth}\n        {\\centering\n        \\includegraphics[width=\\textwidth,keepaspectratio]{Figure1B.jpg}}\n        \\caption{Caption for Figure 1B.}\n    \\end{subfigure}\n    %\\hfill\n    \\vspace{0.2cm}\n    \\hspace{0.2cm}\n    \\begin{subfigure}[b]{0.4\\textwidth}\n        {\\centering\n        \\includegraphics[width=\\textwidth,keepaspectratio]{Figure1C.jpg}}\n        \\caption{Caption for Figure 1C.}\n    \\end{subfigure}\n    \n    \\vspace{0.2cm}\n     \\begin{subfigure}[b]{0.4\\textwidth}\n        {\\centering\n        \\includegraphics[width=\\textwidth,keepaspectratio]{Figure1D.jpg}}\n        \\caption{Caption for Figure 1D.}\n    \\end{subfigure}\n\n    \\caption{}\n    \\label{fig:figure4}\n\\end{figure*}\nThis type of approach was used in article 24912 by Ayik as shown below:\n\n\n\nMultiple figures within an Overleaf layout.",
     "crumbs": [
       "LaTeX",
       "Figures"
@@ -662,7 +662,7 @@
     "href": "references.html",
     "title": "References",
     "section": "",
-    "text": "Tip and tricks\nreferences start with \\begin{CSLReferences}{1}{} and end with \\end{CSLReferences}.\nEach reference is a \\bititem{}. You can write a label for each reference (e.g. \\bibitem{abedin2018}) but it`s not necessary. The references should be formatted according to the APA 7 format, manually (but see the tips and tricks below for a time saver).\nYou can give the list of references to Copilot and ask it to format it for you and even get the DOIs.",
+    "text": "Crossref Simple Text Query\nreferences start with \\begin{CSLReferences}{1}{} and end with \\end{CSLReferences}.\nEach reference is a \\bititem{}. You can write a label for each reference (e.g. \\bibitem{abedin2018}) but it`s not necessary. The references should be formatted according to the APA 7 format, manually (but see the tips and tricks below for a time saver).\n```{latex}}\n```\nPart of APA style is to prevent references from carrying across two columns or across a page. You may need to add a break before a reference to prevent it from being split across columns or pages. In this example from 24912 Ayik, the was used to provide space and push a reference to the next column or page.\nYou can paste each reference on its own line into the Simple Text Query form at Crossref’s website. This will match each reference to a DOI if it does not already have one. Be sure to maintain the resolver (https://doi.org/) before each DOI as this is an important part of each DOI being a persistent link. This is an easy way to make sure every reference has a DOI, if it exists.",
     "crumbs": [
       "LaTeX",
       "References"
@@ -672,8 +672,8 @@
     "objectID": "references.html#tip-and-tricks",
     "href": "references.html#tip-and-tricks",
     "title": "References",
-    "section": "",
-    "text": "Format this list of references in APA7 for latex using \\CSLReferences. Also, get the DOI when its missing and include the DOI as a URL using \\url{}:\n\n[Paste your references here]",
+    "section": "Tip and tricks",
+    "text": "Tip and tricks\nYou can give the list of references to Copilot and ask it to format it for you and even get the DOIs.\n\nFormat this list of references in APA7 for latex using \\CSLReferences. Include the DOI as a URL using \\url{}:\n\n[Paste your references here]",
     "crumbs": [
       "LaTeX",
       "References"

@@ -104,3 +104,7 @@ Occassionally, we need to position multiple figures on a page that may have a co
     \label{fig:figure4}
 \end{figure*}
 ```
+
+This type of approach was used in article 24912 by Ayik as shown below:
+
+![Multiple figures within an Overleaf layout.](img/multiple_figures.png)

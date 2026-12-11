@@ -3,7 +3,8 @@
 references start with **\\begin{CSLReferences}{1}{}** and end with **\\end{CSLReferences}**.\
 Each reference is a **\\bititem{}**. You can write a label for each reference (e.g. \\bibitem{abedin2018}) but it\`s not necessary. The references should be formatted according to the APA 7 format, manually (but see the tips and tricks below for a time saver).
 
-```{latex}}
+\`\`\`{latex}}
+
 \section{References}
 \begin{CSLReferences}{1}{0}
 
@@ -15,12 +16,27 @@ Abedin, B., & Babar, A. (2018). Institutional vs. non-institutional use of socia
 Aldekhyyel, R., Binkheder, S., Aldekhyyel, S., Alhumaid, N., Hassounah, M., AlMogbel, A., & Jamal, A. (2022). The Saudi ministries Twitter communication strategies during the COVID-19 pandemic: A qualitative content analysis study. \textit{Public Health in Practice}, 3, 100257. \url{https://doi.org/10.1016/j.puhip.2022.100257}
 
 \end{CSLReferences}
+
+\`\`\`
+
+Part of APA style is to prevent references from carrying across two columns or across a page. You may need to add a break before a reference to prevent it from being split across columns or pages. In this example from 24912 Ayik, the \break was used to provide space and push a reference to the next column or page.
+
+``` Latex
+\bibitem[\citeproc]{} 
+Apuke, O. D., Omar, B., \& Tunca, E. A. (2023). Literacy Concepts as an Intervention Strategy for Improving Fake News Knowledge, Detection Skills, and Curtailing the Tendency to Share Fake News in Nigeria. \textit{Child \& Youth Services},\textit{ 44}(1). \href{https://doi.org/10.1080/0145935X.2021.2024758}{https://doi.org/10.1080/0145935X.2021.2024758} 
+\break
 ```
+
+![](img/reference_break.png){fig-align="center"}
+
+## Crossref Simple Text Query
+
+You can paste each reference on its own line into the [Simple Text Query form](https://www.crossref.org/documentation/retrieve-metadata/simple-text-query/) at Crossref's website. This will match each reference to a DOI if it does not already have one. Be sure to maintain the resolver (https://doi.org/) before each DOI as this is an important part of each DOI being a persistent link. This is an easy way to make sure every reference has a DOI, if it exists.
 
 ## Tip and tricks
 
 You can give the list of references to Copilot and ask it to format it for you and even get the DOIs.
 
-> Format this list of references in APA7 for latex using \\CSLReferences. Also, get the DOI when its missing and include the DOI as a URL using \\url{}:\
+> Format this list of references in APA7 for latex using \\CSLReferences. Include the DOI as a URL using \\url{}:\
 > \
 > \[Paste your references here\]
