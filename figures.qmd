@@ -59,3 +59,48 @@ In our articles, we most commonly scale it relative to the text width of the pag
 ```
 
 In this case, the image is being scaled 0.8 that of the text width at the top of the page. There are also other parameters for determining the width such as `\columnsep`, `\linewidth`, `\textheight`, `\paperheight`. More can be found [here](https://docs.overleaf.com/writing-and-editing/inserting-images/advanced-latex-image-topics#commonly-used-latex-units-and-lengths), but we most commonly use \textwidth.
+
+## Multiple figures
+
+Occassionally, we need to position multiple figures on a page that may have a common figure caption. In this example, there are 4 images that needed to be placed in a 2 x 2 arrangement at the top of the page.
+
+``` LateX
+% ---- Figure 4 ------
+
+\begin{figure*}[!t]
+    \centering
+
+    \begin{subfigure}[b]{0.4\textwidth}
+        {\centering
+        \includegraphics[width=\textwidth,keepaspectratio]{Figure1A.jpg}}
+        \caption{Caption for Figure 1A.}
+    \end{subfigure}
+
+    %\hfill
+    \vspace{0.2cm}
+
+    \begin{subfigure}[b]{0.4\textwidth}
+        {\centering
+        \includegraphics[width=\textwidth,keepaspectratio]{Figure1B.jpg}}
+        \caption{Caption for Figure 1B.}
+    \end{subfigure}
+    %\hfill
+    \vspace{0.2cm}
+    \hspace{0.2cm}
+    \begin{subfigure}[b]{0.4\textwidth}
+        {\centering
+        \includegraphics[width=\textwidth,keepaspectratio]{Figure1C.jpg}}
+        \caption{Caption for Figure 1C.}
+    \end{subfigure}
+    
+    \vspace{0.2cm}
+     \begin{subfigure}[b]{0.4\textwidth}
+        {\centering
+        \includegraphics[width=\textwidth,keepaspectratio]{Figure1D.jpg}}
+        \caption{Caption for Figure 1D.}
+    \end{subfigure}
+
+    \caption{}
+    \label{fig:figure4}
+\end{figure*}
+```

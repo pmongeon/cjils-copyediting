@@ -258,6 +258,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <ul>
   <li><a href="#positioning" id="toc-positioning" class="nav-link active" data-scroll-target="#positioning">Positioning</a></li>
   <li><a href="#changing-image-size" id="toc-changing-image-size" class="nav-link" data-scroll-target="#changing-image-size">Changing image size</a></li>
+  <li><a href="#multiple-figures" id="toc-multiple-figures" class="nav-link" data-scroll-target="#multiple-figures">Multiple figures</a></li>
   </ul>
 </nav>
     </div>
@@ -324,6 +325,48 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb5-3"><a href="#cb5-3"></a><span class="fu">\centering</span></span>
 <span id="cb5-4"><a href="#cb5-4"></a><span class="kw">\end</span>{<span class="ex">figure</span>}</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 <p>In this case, the image is being scaled 0.8 that of the text width at the top of the page. There are also other parameters for determining the width such as <code>\columnsep</code>, <code>\linewidth</code>, <code>\textheight</code>, <code>\paperheight</code>. More can be found <a href="https://docs.overleaf.com/writing-and-editing/inserting-images/advanced-latex-image-topics#commonly-used-latex-units-and-lengths">here</a>, but we most commonly use .</p>
+</section>
+<section id="multiple-figures" class="level2">
+<h2 class="anchored" data-anchor-id="multiple-figures">Multiple figures</h2>
+<p>Occassionally, we need to position multiple figures on a page that may have a common figure caption. In this example, there are 4 images that needed to be placed in a 2 x 2 arrangement at the top of the page.</p>
+<div class="sourceCode" id="cb6"><pre class="sourceCode numberSource latex number-lines code-with-copy"><code class="sourceCode latex"><span id="cb6-1"><a href="#cb6-1"></a><span class="co">% ---- Figure 4 ------</span></span>
+<span id="cb6-2"><a href="#cb6-2"></a></span>
+<span id="cb6-3"><a href="#cb6-3"></a><span class="kw">\begin</span>{<span class="ex">figure*</span>}[!t]</span>
+<span id="cb6-4"><a href="#cb6-4"></a>    <span class="fu">\centering</span></span>
+<span id="cb6-5"><a href="#cb6-5"></a></span>
+<span id="cb6-6"><a href="#cb6-6"></a>    <span class="kw">\begin</span>{<span class="ex">subfigure</span>}[b]{0.4<span class="fu">\textwidth</span>}</span>
+<span id="cb6-7"><a href="#cb6-7"></a>        {<span class="fu">\centering</span></span>
+<span id="cb6-8"><a href="#cb6-8"></a>        <span class="bu">\includegraphics</span>[width=<span class="fu">\textwidth</span>,keepaspectratio]{<span class="ex">Figure1A.jpg</span>}}</span>
+<span id="cb6-9"><a href="#cb6-9"></a>        <span class="fu">\caption</span>{Caption for Figure 1A.}</span>
+<span id="cb6-10"><a href="#cb6-10"></a>    <span class="kw">\end</span>{<span class="ex">subfigure</span>}</span>
+<span id="cb6-11"><a href="#cb6-11"></a></span>
+<span id="cb6-12"><a href="#cb6-12"></a>    <span class="co">%\hfill</span></span>
+<span id="cb6-13"><a href="#cb6-13"></a>    <span class="fu">\vspace</span>{0.2cm}</span>
+<span id="cb6-14"><a href="#cb6-14"></a></span>
+<span id="cb6-15"><a href="#cb6-15"></a>    <span class="kw">\begin</span>{<span class="ex">subfigure</span>}[b]{0.4<span class="fu">\textwidth</span>}</span>
+<span id="cb6-16"><a href="#cb6-16"></a>        {<span class="fu">\centering</span></span>
+<span id="cb6-17"><a href="#cb6-17"></a>        <span class="bu">\includegraphics</span>[width=<span class="fu">\textwidth</span>,keepaspectratio]{<span class="ex">Figure1B.jpg</span>}}</span>
+<span id="cb6-18"><a href="#cb6-18"></a>        <span class="fu">\caption</span>{Caption for Figure 1B.}</span>
+<span id="cb6-19"><a href="#cb6-19"></a>    <span class="kw">\end</span>{<span class="ex">subfigure</span>}</span>
+<span id="cb6-20"><a href="#cb6-20"></a>    <span class="co">%\hfill</span></span>
+<span id="cb6-21"><a href="#cb6-21"></a>    <span class="fu">\vspace</span>{0.2cm}</span>
+<span id="cb6-22"><a href="#cb6-22"></a>    <span class="fu">\hspace</span>{0.2cm}</span>
+<span id="cb6-23"><a href="#cb6-23"></a>    <span class="kw">\begin</span>{<span class="ex">subfigure</span>}[b]{0.4<span class="fu">\textwidth</span>}</span>
+<span id="cb6-24"><a href="#cb6-24"></a>        {<span class="fu">\centering</span></span>
+<span id="cb6-25"><a href="#cb6-25"></a>        <span class="bu">\includegraphics</span>[width=<span class="fu">\textwidth</span>,keepaspectratio]{<span class="ex">Figure1C.jpg</span>}}</span>
+<span id="cb6-26"><a href="#cb6-26"></a>        <span class="fu">\caption</span>{Caption for Figure 1C.}</span>
+<span id="cb6-27"><a href="#cb6-27"></a>    <span class="kw">\end</span>{<span class="ex">subfigure</span>}</span>
+<span id="cb6-28"><a href="#cb6-28"></a>    </span>
+<span id="cb6-29"><a href="#cb6-29"></a>    <span class="fu">\vspace</span>{0.2cm}</span>
+<span id="cb6-30"><a href="#cb6-30"></a>     <span class="kw">\begin</span>{<span class="ex">subfigure</span>}[b]{0.4<span class="fu">\textwidth</span>}</span>
+<span id="cb6-31"><a href="#cb6-31"></a>        {<span class="fu">\centering</span></span>
+<span id="cb6-32"><a href="#cb6-32"></a>        <span class="bu">\includegraphics</span>[width=<span class="fu">\textwidth</span>,keepaspectratio]{<span class="ex">Figure1D.jpg</span>}}</span>
+<span id="cb6-33"><a href="#cb6-33"></a>        <span class="fu">\caption</span>{Caption for Figure 1D.}</span>
+<span id="cb6-34"><a href="#cb6-34"></a>    <span class="kw">\end</span>{<span class="ex">subfigure</span>}</span>
+<span id="cb6-35"><a href="#cb6-35"></a></span>
+<span id="cb6-36"><a href="#cb6-36"></a>    <span class="fu">\caption</span>{}</span>
+<span id="cb6-37"><a href="#cb6-37"></a>    <span class="kw">\label</span>{<span class="ex">fig:figure4</span>}</span>
+<span id="cb6-38"><a href="#cb6-38"></a><span class="kw">\end</span>{<span class="ex">figure*</span>}</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 
 
 </section>

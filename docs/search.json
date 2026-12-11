@@ -537,6 +537,17 @@
     ]
   },
   {
+    "objectID": "figures.html#multiple-figures",
+    "href": "figures.html#multiple-figures",
+    "title": "Figures",
+    "section": "Multiple figures",
+    "text": "Multiple figures\nOccassionally, we need to position multiple figures on a page that may have a common figure caption. In this example, there are 4 images that needed to be placed in a 2 x 2 arrangement at the top of the page.\n% ---- Figure 4 ------\n\n\\begin{figure*}[!t]\n    \\centering\n\n    \\begin{subfigure}[b]{0.4\\textwidth}\n        {\\centering\n        \\includegraphics[width=\\textwidth,keepaspectratio]{Figure1A.jpg}}\n        \\caption{Caption for Figure 1A.}\n    \\end{subfigure}\n\n    %\\hfill\n    \\vspace{0.2cm}\n\n    \\begin{subfigure}[b]{0.4\\textwidth}\n        {\\centering\n        \\includegraphics[width=\\textwidth,keepaspectratio]{Figure1B.jpg}}\n        \\caption{Caption for Figure 1B.}\n    \\end{subfigure}\n    %\\hfill\n    \\vspace{0.2cm}\n    \\hspace{0.2cm}\n    \\begin{subfigure}[b]{0.4\\textwidth}\n        {\\centering\n        \\includegraphics[width=\\textwidth,keepaspectratio]{Figure1C.jpg}}\n        \\caption{Caption for Figure 1C.}\n    \\end{subfigure}\n    \n    \\vspace{0.2cm}\n     \\begin{subfigure}[b]{0.4\\textwidth}\n        {\\centering\n        \\includegraphics[width=\\textwidth,keepaspectratio]{Figure1D.jpg}}\n        \\caption{Caption for Figure 1D.}\n    \\end{subfigure}\n\n    \\caption{}\n    \\label{fig:figure4}\n\\end{figure*}",
+    "crumbs": [
+      "LaTeX",
+      "Figures"
+    ]
+  },
+  {
     "objectID": "tables.html",
     "href": "tables.html",
     "title": "Tables",
