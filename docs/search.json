@@ -508,7 +508,7 @@
     "href": "figures.html",
     "title": "Figures",
     "section": "",
-    "text": "Upcoming…",
+    "text": "The Overleaf website and their documentation is a good place to start for figures. A few of the basics are included below.\nFor basic placement of an image or figure, you first declare an environment for the figure and follow it with a single letter parameter, in this case, I used ‘h’. This parameter determines its placement on the page. This is followed by the command that calls the image. The ‘Plot’ in the curly brackets is the filename of your image and can include relative or explicit path to the file. This might be ‘figure_1.png’, or ‘images/figure_1.png’ for example. A width parameter has also been passed in brackets just before the filename. Lastly, centering is declared and the figure environment is closed.\n\\begin{figure}[h]\n\\includegraphics[width=8cm]{Plot}\n\\centering\n\\end{figure}\nThe effect is this:",
     "crumbs": [
       "LaTeX",
       "Figures"

@@ -1,3 +1,16 @@
 # Figures {.unnumbered}
 
-Upcoming...
+The [Overleaf website](https://www.overleaf.com/learn/latex/Positioning_images_and_tables) and their [documentation](https://docs.overleaf.com/writing-and-editing/inserting-images/positioning-figures) is a good place to start for figures. A few of the basics are included below.
+
+For basic placement of an image or figure, you first declare an environment for the figure and follow it with a single letter parameter, in this case, I used 'h'. This parameter determines its placement on the page. This is followed by the command that calls the image. The 'Plot' in the curly brackets is the filename of your image and can include relative or explicit path to the file. This might be 'figure_1.png', or 'images/figure_1.png' for example. A width parameter has also been passed in brackets just before the filename. Lastly, centering is declared and the figure environment is closed.
+
+``` Latex
+\begin{figure}[h]
+\includegraphics[width=8cm]{Plot}
+\centering
+\end{figure}
+```
+
+The effect is this:
+
+![](img/figure_1.png){fig-align="center"}
