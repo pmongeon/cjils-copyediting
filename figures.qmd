@@ -1,16 +1,61 @@
 # Figures {.unnumbered}
 
+## Positioning
+
 The [Overleaf website](https://www.overleaf.com/learn/latex/Positioning_images_and_tables) and their [documentation](https://docs.overleaf.com/writing-and-editing/inserting-images/positioning-figures) is a good place to start for figures. A few of the basics are included below.
 
 For basic placement of an image or figure, you first declare an environment for the figure and follow it with a single letter parameter, in this case, I used 'h'. This parameter determines its placement on the page. This is followed by the command that calls the image. The 'Plot' in the curly brackets is the filename of your image and can include relative or explicit path to the file. This might be 'figure_1.png', or 'images/figure_1.png' for example. A width parameter has also been passed in brackets just before the filename. Lastly, centering is declared and the figure environment is closed.
 
 ``` Latex
 \begin{figure}[h]
-\includegraphics[width=8cm]{Plot}
+\includegraphics[width=8cm]{figure_1.png}
 \centering
 \end{figure}
 ```
 
-The effect is this:
+The effect is this with the image centered within the width of the text block with a width of 8cm:
 
 ![](img/figure_1.png){fig-align="center"}
+
+The parameters for page placement, (where 'h' was used in this case), allow you to position the image relative to the source text. You can find the [table here](https://docs.overleaf.com/writing-and-editing/inserting-images/positioning-figures). Note that you can use a ! just before the parameter to override any document level parameters. Most commonly, we use \[!t\] or \[t\] in our articles to position the figure at the top of the page. Note how this works within the source text despite the figure environment being declared below the text.
+
+``` LateX
+In the next example the figure will be positioned 
+above this sentence.
+
+\begin{figure}[t]
+\includegraphics[width=8cm]{figure_2.png}
+\centering
+\end{figure} 
+```
+
+## Changing image size
+
+Changing the image size also affects layout, shifting following text up or down. The documentation on changing size can be [found here](https://docs.overleaf.com/writing-and-editing/inserting-images/changing-image-size-and-rotating-the-picture). Within the figure environment, there are many ways to control the size of the image. You can scale it relative to the image file.
+
+``` LateX
+\begin{figure}[h]
+\includegraphics[scale=1.5]{figure_1.png}
+\centering
+\end{figure}
+```
+
+Or explicitly with dimensions using many[ different units of measure](https://docs.overleaf.com/writing-and-editing/inserting-images/advanced-latex-image-topics#commonly-used-latex-units-and-lengths):
+
+``` LateX
+\begin{figure}[h]
+\includegraphics[width=20mm height=20mm]{figure_1.png}
+\centering
+\end{figure}
+```
+
+In our articles, we most commonly scale it relative to the text width of the page or column:
+
+``` LateX
+\begin{figure}[t]
+\includegraphics[width=0.8\textwidth]{figure_1.png}
+\centering
+\end{figure}
+```
+
+In this case, the image is being scaled 0.8 that of the text width at the top of the page. There are also other parameters for determining the width such as `\columnsep`, `\linewidth`, `\textheight`, `\paperheight`. More can be found [here](https://docs.overleaf.com/writing-and-editing/inserting-images/advanced-latex-image-topics#commonly-used-latex-units-and-lengths), but we most commonly use \textwidth.
